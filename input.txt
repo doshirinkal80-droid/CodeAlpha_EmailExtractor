@@ -1,0 +1,7 @@
+Hello team,
+
+Please contact us at support@example.com for assistance.
+You can also reach admin123@gmail.com or info@company.org.
+
+Thanks,
+Team
